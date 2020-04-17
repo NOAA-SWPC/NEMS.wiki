@@ -21,11 +21,11 @@ Set the VTK file name without its extension (`.vtk`)
 
 This keyword marks the beginning of a table, which provides (1st column) the list of vertical levels (in km) required for the intermediate 3D mesh. Symbol **`::`** indicates the end of the table.
 
-A shortened sample of `med.rc` is shown below (omitted lines are shown as `[...]):
+A shortened sample of `med.rc` is shown below (omitted lines are shown as `[...]`):
 
 ```
 #############################################
-####  SWIO Mediator Configuration File  #####
+####  SWPC Mediator Configuration File  #####
 #############################################
 
 mesh_write: false
